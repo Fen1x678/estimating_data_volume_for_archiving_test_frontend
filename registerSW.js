@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/estimating_data_volume_for_archiving_test_frontend/sw.js', { scope: '/estimating_data_volume_for_archiving_test_frontend/' })})}
